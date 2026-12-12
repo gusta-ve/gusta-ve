@@ -25,8 +25,7 @@ Entrei em TI ainda novo com a mania de abrir tudo pra entender como funciona por
 quando quebrava, ir atrás da causa raiz até achar. Esse instinto foi o que me puxou pra segurança.
 
 No dia a dia trabalho com suporte de produção na **T-Systems**, numa linha de montagem de
-caminhões: ambiente crítico, problema sob pressão, infra que não pode cair. Em paralelo, fechando
-**Ciência da Computação na USCS**.
+caminhões: ambiente crítico, problema sob pressão, infra que não pode cair. Terminei **Ciência da Computação na USCS** em 2026.
 
 A eJPT veio como consequência, não como ponto de partida — quando fui atrás dela, já estava com a
 chave virada. Hoje empurro a carreira pro lado ofensivo: mapear o alvo, achar a brecha que passou
